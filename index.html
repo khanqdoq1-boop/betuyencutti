@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tuyền cutti</title>
+        <link href="./style.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <video autoplay muted loop id="video">
+            <source src="./140667-775595962_medium.mp4" type="video/mp4">
+        </video>
+        <header>
+            <h1 align="center">ĐỒNG Ý LÀM EM GÁI MƯA CỦA ANH NHA 💘</h1>
+        </header>
+        <main>
+            <div class="tuyen">
+                <button><a href="./cc.html">Đồng ý💗</a></button>
+                <button id="tuyenn">Không đồng ý❤</button>
+            </div>
+        </main>
+        <script>
+            const tuyenn = document.getElementById("tuyenn");
+            tuyenn.addEventListener("mouseover", function() {
+                let x = (Math.random() - 0.5) * 800;
+                let y = (Math.random() - 0.5) * 400;
+                tuyenn.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        </script>
+    </body>
+</html>
